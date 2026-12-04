@@ -1,0 +1,75 @@
+{
+  "pageTitle": "Notificações",
+  "pageDescription": "Seus alertas e lembretes recentes",
+  "emptyTitle": "Tudo em dia!",
+  "emptySubtitle": "Nenhuma notificação no momento.",
+  "markAllRead": "Marcar todas como lidas",
+  "filterAll": "Todas",
+  "filterUnread": "Não lidas",
+  "notifications": [
+    {
+      "id": "n1",
+      "type": "medicamento",
+      "title": "Hora do medicamento",
+      "body": "Amoxicilina 500mg — Pedro Silva",
+      "time": "Agora",
+      "read": false
+    },
+    {
+      "id": "n2",
+      "type": "consulta",
+      "title": "Consulta amanhã",
+      "body": "Dr. João Mendes — Cardiologia às 14h00",
+      "time": "2h atrás",
+      "read": false
+    },
+    {
+      "id": "n3",
+      "type": "exame",
+      "title": "Resultado disponível",
+      "body": "Hemograma completo — Ana Silva",
+      "time": "5h atrás",
+      "read": false
+    },
+    {
+      "id": "n4",
+      "type": "medicamento",
+      "title": "Hora do medicamento",
+      "body": "Vitamina D3 — Ana Silva",
+      "time": "Ontem 08h00",
+      "read": true
+    },
+    {
+      "id": "n5",
+      "type": "peso",
+      "title": "Registro de peso",
+      "body": "Lembre-se de registrar seu peso semanal",
+      "time": "Ontem 07h00",
+      "read": true
+    },
+    {
+      "id": "n6",
+      "type": "vacina",
+      "title": "Vacina em atraso",
+      "body": "Influenza — Dona Maria (venceu há 3 dias)",
+      "time": "2 dias atrás",
+      "read": true
+    },
+    {
+      "id": "n7",
+      "type": "laboratorio",
+      "title": "Exame laboratorial",
+      "body": "Glicemia em jejum — Carlos Silva",
+      "time": "3 dias atrás",
+      "read": true
+    },
+    {
+      "id": "n8",
+      "type": "consulta",
+      "title": "Consulta realizada",
+      "body": "Dra. Carla Souza — Pediatria",
+      "time": "5 dias atrás",
+      "read": true
+    }
+  ]
+}
