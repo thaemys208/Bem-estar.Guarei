@@ -1,0 +1,72 @@
+{
+  "pageTitle": "Configurações",
+  "pageDescription": "Gerencie as preferências do aplicativo",
+  "saveButton": "Salvar",
+  "savedMessage": "Salvo com sucesso!",
+  "sections": {
+    "profile": "Perfil do responsável",
+    "appearance": "Aparência",
+    "privacy": "Privacidade e segurança",
+    "data": "Dados e backup",
+    "about": "Sobre o aplicativo"
+  },
+  "profile": {
+    "nameLabel": "Nome",
+    "namePlaceholder": "Seu nome completo",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "seu@email.com",
+    "phoneLabel": "Telefone",
+    "phonePlaceholder": "(11) 99999-9999",
+    "cityLabel": "Cidade",
+    "cityPlaceholder": "Guareí – SP"
+  },
+  "appearance": {
+    "themeLabel": "Tema",
+    "themeLight": "Claro",
+    "themeDark": "Escuro",
+    "themeSystem": "Automático (sistema)",
+    "fontSizeLabel": "Tamanho da fonte",
+    "fontSizeSmall": "Pequeno",
+    "fontSizeNormal": "Normal",
+    "fontSizeLarge": "Grande",
+    "fontSizeXLarge": "Muito grande"
+  },
+  "privacy": {
+    "pinLabel": "PIN de acesso",
+    "pinHint": "Exige PIN ao abrir o aplicativo",
+    "biometricLabel": "Biometria",
+    "biometricHint": "Usar impressão digital ou Face ID",
+    "autoLockLabel": "Bloqueio automático",
+    "autoLockHint": "Bloquear após inatividade",
+    "autoLockOptions": {
+      "1min": "1 minuto",
+      "5min": "5 minutos",
+      "15min": "15 minutos",
+      "30min": "30 minutos",
+      "never": "Nunca"
+    }
+  },
+  "data": {
+    "backupLabel": "Backup automático",
+    "backupHint": "Salvar dados na nuvem automaticamente",
+    "exportLabel": "Exportar dados",
+    "exportHint": "Baixar todos os dados em PDF ou CSV",
+    "exportButton": "Exportar",
+    "clearLabel": "Limpar dados locais",
+    "clearHint": "Remove cache e dados temporários",
+    "clearButton": "Limpar cache"
+  },
+  "about": {
+    "versionLabel": "Versão",
+    "versionValue": "1.0.0",
+    "buildLabel": "Build",
+    "buildValue": "2026.11.03",
+    "developerLabel": "Desenvolvido para",
+    "developerValue": "Bem-estar Guareí",
+    "termsLabel": "Termos de uso",
+    "privacyLabel": "Política de privacidade",
+    "supportLabel": "Suporte"
+  },
+  "logoutButton": "Sair do aplicativo",
+  "logoutConfirm": "Tem certeza que deseja sair?"
+}
