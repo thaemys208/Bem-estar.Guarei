@@ -1,0 +1,67 @@
+{
+  "pageTitle": "Criar conta",
+  "pageDescription": "Crie sua conta no Bem-estar Guareí e gerencie a saúde da sua família.",
+  "heading": "Criar conta",
+  "subheading": "Preencha os dados abaixo para começar",
+  "labelNome": "Nome completo",
+  "placeholderNome": "Seu nome completo",
+  "labelEmail": "E-mail",
+  "placeholderEmail": "seu@email.com",
+  "labelTelefone": "Telefone",
+  "placeholderTelefone": "(14) 99999-9999",
+  "labelCPF": "CPF",
+  "placeholderCPF": "000.000.000-00",
+  "labelSenha": "Senha",
+  "placeholderSenha": "Mínimo 6 caracteres",
+  "labelConfirmar": "Confirmar senha",
+  "placeholderConfirmar": "Repita a senha",
+  "labelTermos": "Li e aceito os",
+  "linkTermos": "Termos de Uso",
+  "linkPrivacidade": "Política de Privacidade",
+  "conjuncaoTermos": "e a",
+  "btnCriar": "Criar conta",
+  "btnCriando": "Criando conta...",
+  "jaTemConta": "Já tem uma conta?",
+  "linkLogin": "Entrar",
+  "erroNome": "Informe seu nome completo.",
+  "erroEmail": "Informe um e-mail válido.",
+  "erroTelefone": "Informe um telefone válido.",
+  "erroCPF": "Informe um CPF válido.",
+  "erroSenhaCurta": "A senha deve ter pelo menos 6 caracteres.",
+  "erroSenhaDiferente": "As senhas não coincidem.",
+  "erroTermos": "Você precisa aceitar os termos para continuar.",
+  "senhasCoincidentes": "As senhas coincidem",
+  "forcaLabel": "Força:",
+  "forcaFraca": "Fraca",
+  "forcaRegular": "Regular",
+  "forcaBoa": "Boa",
+  "forcaForte": "Forte",
+  "sucessoTitulo": "Conta criada!",
+  "sucessoSubtitulo": "Sua conta foi criada com sucesso. Bem-vindo ao Bem-estar Guareí!",
+  "btnEntrar": "Entrar agora",
+  "leftTitle": "Cuide da saúde da sua família",
+  "leftDesc": "Centralize consultas, medicamentos, exames e muito mais em um só lugar. Simples, seguro e acessível.",
+  "leftFeatures": [
+    {
+      "id": "f1",
+      "icon": "users",
+      "label": "Até 10 membros na família"
+    },
+    {
+      "id": "f2",
+      "icon": "shield",
+      "label": "Dados protegidos e criptografados"
+    },
+    {
+      "id": "f3",
+      "icon": "bell",
+      "label": "Lembretes de consultas e medicamentos"
+    },
+    {
+      "id": "f4",
+      "icon": "heart",
+      "label": "Histórico completo de saúde"
+    }
+  ],
+  "copyright": "© 2026 Bem-estar Guareí. Todos os direitos reservados."
+}
