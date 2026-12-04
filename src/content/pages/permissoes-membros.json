@@ -1,0 +1,27 @@
+{
+  "pageTitle": "Permissões entre membros",
+  "pageDescription": "Defina quais membros podem visualizar dados de saúde de outros membros da família",
+  "saveButton": "Salvar permissões",
+  "savedMessage": "Permissões salvas!",
+  "canViewLabel": "pode ver dados de",
+  "allLabel": "Todos",
+  "noneLabel": "Nenhum",
+  "selfNote": "Cada membro sempre vê seus próprios dados",
+  "modulesTitle": "Módulos visíveis",
+  "modulesSectionHint": "Selecione quais seções este membro pode visualizar dos outros",
+  "emptyHint": "Cadastre membros da família para configurar permissões",
+  "memberSectionTitle": "Selecione um membro para configurar",
+  "viewerLabel": "Quem acessa",
+  "targetLabel": "Cujos dados são visíveis",
+  "modules": {
+    "consultas": "Consultas",
+    "medicamentos": "Medicamentos",
+    "exames": "Exames",
+    "sinais_vitais": "Sinais Vitais",
+    "laboratorio": "Laboratório",
+    "historico": "Histórico",
+    "saude_feminina": "Saúde da Mulher",
+    "gestacao": "Gestação",
+    "peso": "Peso"
+  }
+}
