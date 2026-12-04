@@ -1,0 +1,58 @@
+{
+  "hero": {
+    "title": "Saúde da sua família",
+    "subtitle": "em um só lugar",
+    "description": "Consultas, medicamentos, exames e muito mais — tudo organizado para você e sua família em Guareí.",
+    "copyright": "© 2026 Bem-estar Guareí · Todos os direitos reservados"
+  },
+  "stats": [
+    {
+      "id": "s1",
+      "label": "Membros cadastrados",
+      "value": "4"
+    },
+    {
+      "id": "s2",
+      "label": "Consultas agendadas",
+      "value": "3"
+    },
+    {
+      "id": "s3",
+      "label": "Medicamentos ativos",
+      "value": "6"
+    },
+    {
+      "id": "s4",
+      "label": "Exames registrados",
+      "value": "12"
+    }
+  ],
+  "form": {
+    "heading": "Bem-vindo de volta",
+    "subheading": "Escolha como deseja entrar na sua conta",
+    "passwordLabel": "Senha",
+    "forgotPassword": "Esqueci minha senha",
+    "submitButton": "Entrar na conta",
+    "loadingText": "Entrando...",
+    "noAccount": "Não tem conta?",
+    "requestAccess": "Solicitar acesso",
+    "errorIdentificador": "Preencha o campo de identificação.",
+    "errorSenha": "Informe sua senha."
+  },
+  "accessibility": {
+    "buttonTitle": "Dificuldades para entrar?",
+    "buttonSubtitle": "Opções de acessibilidade e suporte",
+    "modalTitle": "Precisa de ajuda?",
+    "modalSubtitle": "Escolha como prefere entrar",
+    "closeButton": "Fechar",
+    "phoneTitle": "Ligar para suporte",
+    "phoneSubtitle": "Atendimento humano disponível",
+    "phoneNumber": "(14) 3000-0000",
+    "readerTitle": "Leitor de tela",
+    "readerSubtitle": "Ativar narração de voz para navegar",
+    "keyboardTitle": "Teclado ampliado",
+    "keyboardSubtitle": "Letras e números maiores na tela",
+    "tutorialTitle": "Tutorial passo a passo",
+    "tutorialSubtitle": "Guia visual para fazer o login"
+  }
+}
