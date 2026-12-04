@@ -1,0 +1,68 @@
+{
+  "colorOptions": [
+    {
+      "value": "bg-pink-400",
+      "label": "Rosa",
+      "id": "L2bAqsORlDEBq-rfw4mnZ"
+    },
+    {
+      "value": "bg-blue-500",
+      "label": "Azul",
+      "id": "mzDUqG3Ew1-PPzAU9nuDT"
+    },
+    {
+      "value": "bg-purple-400",
+      "label": "Roxo",
+      "id": "9V5JPMHyvj86-1C4PyOx6"
+    },
+    {
+      "value": "bg-green-400",
+      "label": "Verde",
+      "id": "7bWf5gAheli6PnqCP_vpR"
+    },
+    {
+      "value": "bg-amber-400",
+      "label": "Âmbar",
+      "id": "nHn3Jls9Ogfl1n10NbtPD"
+    },
+    {
+      "value": "bg-red-400",
+      "label": "Vermelho",
+      "id": "YExV8B4R6Ug9og6-Z5JYv"
+    },
+    {
+      "value": "bg-teal-400",
+      "label": "Teal",
+      "id": "wUIXtdeAsR_elFTU2Y_Al"
+    },
+    {
+      "value": "bg-orange-400",
+      "label": "Laranja",
+      "id": "n2fRKjPJJcHtw7W_MUUbe"
+    }
+  ],
+  "statusOptions": [
+    "Saudável",
+    "Atenção",
+    "Consulta agendada"
+  ],
+  "bloodTypes": [
+    "A+",
+    "A-",
+    "B+",
+    "B-",
+    "AB+",
+    "AB-",
+    "O+",
+    "O-"
+  ],
+  "roleOptions": [
+    "Mãe",
+    "Pai",
+    "Filho",
+    "Filha",
+    "Avó",
+    "Avô",
+    "Outro"
+  ]
+}
