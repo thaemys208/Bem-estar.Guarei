@@ -1,0 +1,30 @@
+{
+  "specialties": [
+    "Clínico Geral",
+    "Cardiologia",
+    "Pediatria",
+    "Ginecologia",
+    "Dermatologia",
+    "Ortopedia",
+    "Neurologia",
+    "Oftalmologia",
+    "Odontologia",
+    "Psicologia",
+    "Outro"
+  ],
+  "statusLabels": {
+    "agendada": "Agendada",
+    "realizada": "Realizada",
+    "cancelada": "Cancelada"
+  },
+  "filterLabels": {
+    "todas": "Todas",
+    "agendada": "Agendadas",
+    "realizada": "Realizadas",
+    "cancelada": "Canceladas"
+  },
+  "emptyState": {
+    "title": "Nenhuma consulta encontrada",
+    "hint": "Tente mudar o filtro ou agende uma nova consulta"
+  }
+}
