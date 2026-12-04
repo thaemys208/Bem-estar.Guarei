@@ -1,0 +1,63 @@
+{
+  "pageTitle": "Notificações",
+  "pageDescription": "Configure como e quando deseja receber alertas de saúde",
+  "saveButton": "Salvar configurações",
+  "savedMessage": "Configurações salvas!",
+  "channelTitle": "Canal de notificação",
+  "channelHint": "Escolha como receber os alertas",
+  "silenceTitle": "Horário de silêncio",
+  "silenceHint": "Nenhuma notificação será enviada neste período",
+  "silenceFrom": "Das",
+  "silenceTo": "Até",
+  "silenceToggle": "Ativar horário de silêncio",
+  "categoriesTitle": "Categorias de alerta",
+  "categoriesHint": "Ative ou desative alertas por tipo",
+  "channels": {
+    "push": "Notificação no celular",
+    "email": "E-mail",
+    "sms": "SMS"
+  },
+  "categories": {
+    "medicamentos": {
+      "label": "Medicamentos",
+      "hint": "Lembrete de doses e reposição de estoque"
+    },
+    "consultas": {
+      "label": "Consultas",
+      "hint": "Lembretes de consultas agendadas"
+    },
+    "exames": {
+      "label": "Exames e Prescrições",
+      "hint": "Vencimento de exames e resultados"
+    },
+    "sinais_vitais": {
+      "label": "Sinais Vitais",
+      "hint": "Alertas de valores fora do normal"
+    },
+    "laboratorio": {
+      "label": "Laboratório",
+      "hint": "Resultados alterados ou críticos"
+    },
+    "peso": {
+      "label": "Peso e IMC",
+      "hint": "Metas e variações significativas"
+    },
+    "gestacao": {
+      "label": "Gestação",
+      "hint": "Marcos semanais e consultas pré-natal"
+    },
+    "vacinas": {
+      "label": "Vacinas",
+      "hint": "Datas de vacinação e reforços"
+    }
+  },
+  "antecedenceTitle": "Antecedência dos lembretes",
+  "antecedenceOptions": {
+    "15min": "15 minutos antes",
+    "30min": "30 minutos antes",
+    "1h": "1 hora antes",
+    "2h": "2 horas antes",
+    "1d": "1 dia antes",
+    "2d": "2 dias antes"
+  }
+}
