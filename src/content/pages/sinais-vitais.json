@@ -1,0 +1,76 @@
+{
+  "pageTitle": "Sinais Vitais",
+  "pageDescription": "Registre e acompanhe os sinais vitais da sua família",
+  "addButton": "Novo Registro",
+  "saveButton": "Salvar Registro",
+  "cancelButton": "Cancelar",
+  "editButton": "Editar",
+  "deleteButton": "Excluir",
+  "emptyTitle": "Nenhum registro ainda",
+  "emptyHint": "Toque em \"Novo Registro\" para adicionar o primeiro sinal vital",
+  "filterAll": "Todos",
+  "notesPlaceholder": "Observações (opcional)",
+  "notesLabel": "Observações",
+  "memberLabel": "Membro da família",
+  "memberPlaceholder": "Selecione o membro",
+  "dateLabel": "Data",
+  "timeLabel": "Hora",
+  "statusLabels": {
+    "normal": "Normal",
+    "atencao": "Atenção",
+    "critico": "Crítico"
+  },
+  "tipos": {
+    "pressao": {
+      "label": "Pressão Arterial",
+      "unidade": "mmHg",
+      "normal": "< 120/80 mmHg",
+      "placeholder1": "Sistólica (ex: 120)",
+      "placeholder2": "Diastólica (ex: 80)",
+      "hint": "Informe sistólica e diastólica"
+    },
+    "frequencia": {
+      "label": "Frequência Cardíaca",
+      "unidade": "bpm",
+      "normal": "60–100 bpm",
+      "placeholder1": "Ex: 72",
+      "hint": "Batimentos por minuto"
+    },
+    "temperatura": {
+      "label": "Temperatura",
+      "unidade": "°C",
+      "normal": "36,0–37,5 °C",
+      "placeholder1": "Ex: 36,8",
+      "hint": "Use vírgula para decimais"
+    },
+    "saturacao": {
+      "label": "Saturação O₂",
+      "unidade": "%",
+      "normal": "95–100%",
+      "placeholder1": "Ex: 98",
+      "hint": "Percentual de oxigênio no sangue"
+    },
+    "glicemia": {
+      "label": "Glicemia",
+      "unidade": "mg/dL",
+      "normal": "70–99 mg/dL (jejum)",
+      "placeholder1": "Ex: 95",
+      "hint": "Informe se é em jejum nas observações"
+    },
+    "frequencia_resp": {
+      "label": "Freq. Respiratória",
+      "unidade": "irpm",
+      "normal": "12–20 irpm",
+      "placeholder1": "Ex: 16",
+      "hint": "Respirações por minuto"
+    }
+  },
+  "referenceTitle": "Valores de Referência",
+  "recentTitle": "Registros Recentes",
+  "modalAddTitle": "Novo Sinal Vital",
+  "modalEditTitle": "Editar Registro",
+  "selectTipoLabel": "Tipo de medição",
+  "trendUp": "Subindo",
+  "trendDown": "Caindo",
+  "trendStable": "Estável"
+}
