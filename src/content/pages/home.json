@@ -1,0 +1,68 @@
+{
+  "familyMembers": [
+    {
+      "id": "-1iuVzZG71nZ56OuUFF4I",
+      "name": "Ana Silva",
+      "role": "Mãe",
+      "initials": "AS",
+      "color": "bg-pink-400",
+      "status": "Saudável"
+    },
+    {
+      "id": "nBb2JH_dMCJOlTljMH9iv",
+      "name": "Carlos Silva",
+      "role": "Pai",
+      "initials": "CS",
+      "color": "bg-blue-500",
+      "status": "Consulta agendada"
+    },
+    {
+      "id": "NPZg75ExB2pt9i6X2xq1L",
+      "name": "Sofia Silva",
+      "role": "Filha",
+      "initials": "SS",
+      "color": "bg-purple-400",
+      "status": "Saudável"
+    },
+    {
+      "id": "nR0gQU5g3f0crf2nkq51h",
+      "name": "Pedro Silva",
+      "role": "Filho",
+      "initials": "PS",
+      "color": "bg-green-400",
+      "status": "Atenção"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "E6ZY4qoijisCZ9RTKe2Je",
+      "doctor": "Dr. Carlos Mendes",
+      "specialty": "Cardiologia",
+      "date": "28 Jun",
+      "time": "14h00",
+      "member": "Carlos",
+      "initials": "CS",
+      "color": "bg-blue-500"
+    },
+    {
+      "id": "bNZAMCy_a49qt7ddEVY0M",
+      "doctor": "Dra. Fernanda Lima",
+      "specialty": "Pediatria",
+      "date": "02 Jul",
+      "time": "09h30",
+      "member": "Pedro",
+      "initials": "PS",
+      "color": "bg-green-400"
+    },
+    {
+      "id": "PaA_3qW9RQlQfic4W7RCp",
+      "doctor": "Dra. Beatriz Costa",
+      "specialty": "Ginecologia",
+      "date": "10 Jul",
+      "time": "11h00",
+      "member": "Ana",
+      "initials": "AS",
+      "color": "bg-pink-400"
+    }
+  ]
+}
