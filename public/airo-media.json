@@ -1,0 +1,12 @@
+{
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-horizontal-ee5ca1ae.png",
+    "naturalOrientation": "square"
+  },
+  "logo/primary": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-horizontal-f4139e59.jpg",
+    "naturalOrientation": "square"
+  }
+}
