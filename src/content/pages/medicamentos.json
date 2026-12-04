@@ -1,0 +1,56 @@
+{
+  "medColors": [
+    {
+      "value": "bg-red-400",
+      "label": "Vermelho",
+      "id": "BTC8RmzHY0QCwz_1dGHdv"
+    },
+    {
+      "value": "bg-orange-400",
+      "label": "Laranja",
+      "id": "QBe2ktNmRf1AZsavXJyr0"
+    },
+    {
+      "value": "bg-yellow-400",
+      "label": "Amarelo",
+      "id": "egSvqEwtlqqwfF-LnwdKP"
+    },
+    {
+      "value": "bg-green-400",
+      "label": "Verde",
+      "id": "9Gpkrjx57bRaA8oJj2b4R"
+    },
+    {
+      "value": "bg-blue-400",
+      "label": "Azul",
+      "id": "kFUrFfP3YxI7BmXVnDGRb"
+    },
+    {
+      "value": "bg-purple-400",
+      "label": "Roxo",
+      "id": "jOcW5zi4U8DTbz3UGWg1V"
+    },
+    {
+      "value": "bg-pink-400",
+      "label": "Rosa",
+      "id": "j_lFdtl5yYzYV04T4mssm"
+    },
+    {
+      "value": "bg-teal-400",
+      "label": "Teal",
+      "id": "jiSILsf94dNRbFjHTd-uR"
+    }
+  ],
+  "frequenciaLabels": {
+    "diario": "1x ao dia",
+    "2x_dia": "2x ao dia",
+    "3x_dia": "3x ao dia",
+    "semanal": "Semanal",
+    "mensal": "Mensal",
+    "conforme_necessario": "Conforme necessário"
+  },
+  "emptyState": {
+    "hoje": "Nenhum medicamento para hoje",
+    "todos": "Nenhum medicamento cadastrado"
+  }
+}
