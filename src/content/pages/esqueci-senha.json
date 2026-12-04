@@ -1,0 +1,60 @@
+{
+  "pageTitle": "Recuperar senha",
+  "pageDescription": "Redefina sua senha de acesso ao Bem-estar Guareí.",
+  "step1Title": "Esqueci minha senha",
+  "step1Subtitle": "Informe como deseja receber o código de recuperação",
+  "step2Title": "Código de verificação",
+  "step2Subtitle": "Enviamos um código para",
+  "step3Title": "Nova senha",
+  "step3Subtitle": "Crie uma senha segura para sua conta",
+  "step4Title": "Senha redefinida!",
+  "step4Subtitle": "Sua senha foi alterada com sucesso. Agora você pode entrar com a nova senha.",
+  "btnEnviar": "Enviar código",
+  "btnEnviando": "Enviando código...",
+  "btnVerificar": "Verificar código",
+  "btnVerificando": "Verificando...",
+  "btnSalvar": "Salvar nova senha",
+  "btnSalvando": "Salvando...",
+  "btnEntrar": "Entrar agora",
+  "btnVoltar": "Voltar",
+  "btnVoltarLogin": "Voltar ao login",
+  "btnReenviar": "Reenviar código",
+  "labelCodigo": "Código de 6 dígitos",
+  "labelNovaSenha": "Nova senha",
+  "labelConfirmar": "Confirmar senha",
+  "placeholderNovaSenha": "Mínimo 6 caracteres",
+  "placeholderConfirmar": "Repita a nova senha",
+  "erroCampoVazio": "Informe o campo acima para continuar.",
+  "erroCodigo": "Digite o código de 6 dígitos.",
+  "erroSenhaCurta": "A senha deve ter pelo menos 6 caracteres.",
+  "erroSenhaDiferente": "As senhas não coincidem.",
+  "senhasCoincidentes": "As senhas coincidem",
+  "forcaFraca": "Fraca",
+  "forcaRegular": "Regular",
+  "forcaBoa": "Boa",
+  "forcaForte": "Forte",
+  "forcaLabel": "Força:",
+  "leftTitle": "Recuperação segura",
+  "leftDesc": "Verificamos sua identidade em 3 etapas simples para garantir a segurança da sua conta e dos dados da sua família.",
+  "copyright": "© 2026 Bem-estar Guareí. Todos os direitos reservados.",
+  "progressLabels": [
+    "Identificação",
+    "Verificação",
+    "Nova senha",
+    "Concluído"
+  ],
+  "steps": [
+    {
+      "id": "s1",
+      "label": "1. Identifique-se"
+    },
+    {
+      "id": "s2",
+      "label": "2. Confirme o código"
+    },
+    {
+      "id": "s3",
+      "label": "3. Nova senha"
+    }
+  ]
+}
