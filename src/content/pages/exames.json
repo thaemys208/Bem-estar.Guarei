@@ -1,0 +1,24 @@
+{
+  "emptyState": {
+    "title": "Nenhum documento encontrado",
+    "consultasEmpty": "Nenhuma consulta encontrada",
+    "consultasHint": "Tente mudar o filtro ou agende uma nova consulta"
+  },
+  "categories": {
+    "exame": [
+      "Sangue",
+      "Imagem",
+      "Urina",
+      "Especializado",
+      "Outro"
+    ],
+    "receita": [
+      "Antibiótico",
+      "Cardiovascular",
+      "Suplemento",
+      "Analgésico",
+      "Anti-inflamatório",
+      "Outro"
+    ]
+  }
+}
